@@ -1,22 +1,25 @@
-"""
-BEML Studio v0.1
-Main Entry Point
-"""
-
-def show_menu():
-    print("=" * 50)
-    print("        Welcome to BEML Studio v0.1")
-    print("=" * 50)
-    print()
-    print("1. Create Specification")
-    print("2. Create Engineering Knowledge Object")
-    print("3. Exit")
-    print()
+from generators.bootstrap_generator import BootstrapGenerator
 
 
-def main():
-    show_menu()
+def menu():
+
+    print("=" * 55)
+    print("           BEML Studio v0.1")
+    print("=" * 55)
+
+    print("1. Bootstrap BEML Core")
+    print("2. Exit")
+
+    choice = input("\nSelect Option : ")
+
+    if choice == "1":
+
+        BootstrapGenerator().bootstrap()
+
+    else:
+
+        print("\nGoodbye.")
 
 
 if __name__ == "__main__":
-    main()
+    menu()
